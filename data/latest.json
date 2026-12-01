@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-01T14:49:15Z",
-  "temperature": 5.9,
-  "feels": 4.4,
+  "timestamp": "2026-12-01T14:59:12Z",
+  "temperature": 5.8,
+  "feels": 5.8,
   "rain_rate": 0.0,
   "rain_day": 0.0,
   "rain_month": 0.0,
-  "wind_speed": 6.12,
-  "wind_direction": 198.0
+  "wind_speed": 7.920000000000001,
+  "wind_direction": 164.0
 }
