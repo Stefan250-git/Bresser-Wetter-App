@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-01T17:28:12Z",
+  "timestamp": "2027-01-01T17:38:12Z",
   "temperature": 1.2,
   "feels": 1.2,
   "rain_rate": 0.8,
   "rain_day": 10.4,
   "rain_month": 10.4,
-  "wind_speed": 7.2,
-  "wind_direction": 126.0
+  "wind_speed": 3.9600000000000004,
+  "wind_direction": 168.0
 }
